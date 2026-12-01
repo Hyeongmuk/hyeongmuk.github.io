@@ -1,5 +1,5 @@
 ---
-title: 'Short note on action principle'
+title: 'Short Note on Action Principle'
 description: 'The action principle on extended phase space: the 1-form θ = p dq − H dt, its gauge ambiguity, and how that ambiguity determines the boundary conditions and canonical transformations of the variational problem.'
 date: 2025-04-16
 topic: 'Classical Mechanics & Symplectic Geometry'
