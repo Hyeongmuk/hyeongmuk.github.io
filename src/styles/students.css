@@ -262,9 +262,6 @@
 .ps-students .reading-more>summary h3{display:inline}
 .ps-students .reading-more>summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 .ps-students .reading-more>summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.ps-students .reading-toggle{display:inline-block;margin-left:10px;font:12px/1 var(--sans);color:var(--accent);white-space:nowrap;vertical-align:4px}
-.ps-students .reading-toggle::after{content:"▾";margin-left:5px}
-.ps-students .reading-more[open] .reading-toggle::after{content:"▴"}
 .ps-students .reading-more .reading-tagline{margin:8px 0 0}
 .ps-students .reading-box{margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--paper)}
 .ps-students .reading-box p.reading-intro{font:15.5px/1.72 var(--serif);color:var(--ink);margin:0;max-width:none}
