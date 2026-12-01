@@ -256,3 +256,17 @@
   .ps-students .landing > .page-heading h1 { font-size: 40px; }
   .ps-students .landing > .page-heading > p:last-of-type { font-size: 14px; }
 }
+
+/* Further reading: other people's articles, kept visually apart from the Physics Stories essay cards. */
+.ps-students .reading-section{margin-top:48px}
+.ps-students .reading-entry{border-left:3px solid var(--gold);padding:4px 0 4px 22px;max-width:760px}
+.ps-students .reading-cite{font:600 10.5px/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.ps-students .reading-cite .separator{margin:0 7px;color:#b4b4a9}
+.ps-students .reading-entry h3{font:500 22px/1.32 var(--serif);letter-spacing:-.02em;color:var(--ink);margin:7px 0 9px}
+.ps-students .reading-note{font:13.5px/1.7 var(--sans);color:var(--muted);margin:0}
+.ps-students .reading-links{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline;margin-top:12px;font-size:12.5px}
+.ps-students .reading-links a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.ps-students .reading-related{color:var(--muted)}
+.ps-students .reading-related a{margin-left:6px}
+.ps-students .reading-related a+a{margin-left:14px}
+@media(max-width:760px){.ps-students .reading-section .landing-rule{display:block}.ps-students .reading-section .landing-rule p{margin-top:6px}.ps-students .reading-entry{padding-left:16px}.ps-students .reading-entry h3{font-size:20px}.ps-students .reading-related a{display:inline-block;margin:4px 0 0}.ps-students .reading-related a+a{margin-left:0}.ps-students .reading-related{display:block}}
