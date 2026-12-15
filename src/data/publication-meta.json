@@ -1,4 +1,16 @@
 {
+  "lim2026periodic": {
+    "featured": false,
+    "summary": "Classifies quantum-geometric inequalities across all ten symmetry classes and shows that each is an instance of one inequality of calibrated geometry. The resulting table unifies the known Chern, Euler, Kramers-pair and Dirac-model bounds and adds new Euler-type bounds in classes AI, BDI and CI.",
+    "tags": [
+      "Quantum Geometry",
+      "Symmetry Classes",
+      "Calibrated Geometry"
+    ],
+    "areas": [
+      "Quantum Geometry"
+    ]
+  },
   "lim2026quaternion": {
     "featured": true,
     "summary": "Identifies quaternion-Kähler quantum geometry for Kramers pairs, extending ideal-band geometric relations to time-reversal-symmetric multiband states. This provides a possible starting point for exploring correlated phases without breaking time reversal.",
