@@ -6,12 +6,14 @@ import { parseBibtex, publicationFromBib } from '../src/lib/bibtex.mjs';
 test('parses verified paper records', () => {
   const bib = readFileSync(new URL('../src/data/publications.bib', import.meta.url), 'utf8');
   const records = parseBibtex(bib);
-  assert.equal(records.length, 4);
+  assert.equal(records.length, 5);
   assert.equal(records.find(r => r.id === 'lim2026quaternion').title,
     'Quaternion-Kähler geometry of time reversal symmetric crystals');
-  assert.equal(publicationFromBib(records[0]).authors[0], 'Hyeongmuk Lim');
-  assert.equal(publicationFromBib(records[0]).arxivUrl,
-    'https://arxiv.org/abs/2608.03178');
+  const qk = publicationFromBib(records.find(r => r.id === 'lim2026quaternion'));
+  assert.equal(qk.authors[0], 'Hyeongmuk Lim');
+  assert.equal(qk.arxivUrl, 'https://arxiv.org/abs/2608.03178');
+  assert.equal(publicationFromBib(records.find(r => r.id === 'lim2026periodic')).arxivUrl,
+    'https://arxiv.org/abs/2612.21554');
 });
 test('keeps nested braces and quoted strings intact', () => {
   const p = parseBibtex('@article{key,title={A {Hopf} insulator}, author="Ada Lovelace and Emmy Noether",year=2026}');

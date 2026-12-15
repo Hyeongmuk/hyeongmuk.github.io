@@ -1,7 +1,19 @@
 {
+  "lim2026periodic": {
+    "featured": false,
+    "summary": "Classifies quantum-geometric inequalities across all ten symmetry classes.",
+    "tags": [
+      "Quantum Geometry",
+      "Symmetry Classes",
+      "Calibrated Geometry"
+    ],
+    "areas": [
+      "Quantum Geometry"
+    ]
+  },
   "lim2026quaternion": {
     "featured": true,
-    "summary": "Identifies quaternion-Kähler quantum geometry for Kramers pairs, extending ideal-band geometric relations to time-reversal-symmetric multiband states. This provides a possible starting point for exploring correlated phases without breaking time reversal.",
+    "summary": "Identifies quaternion-Kähler quantum geometry for time-reversal-symmetric Kramers pairs.",
     "tags": [
       "Quantum Geometry",
       "Kramers Pairs",
@@ -14,7 +26,7 @@
   },
   "kim2024unconventional": {
     "featured": false,
-    "summary": "Examines topological transitions whose distinguishing features cannot be captured by band-touching trajectories alone.",
+    "summary": "Studies topological transitions that band-touching trajectories alone cannot capture.",
     "tags": [
       "Topology",
       "Hopf Insulator",
@@ -26,7 +38,7 @@
   },
   "jung2024quadratic": {
     "featured": false,
-    "summary": "Connections between wave-function geometry and Landau levels near quadratic band crossings.",
+    "summary": "Relates quantum geometry to Landau levels near quadratic band crossings.",
     "tags": [
       "Quantum Geometry",
       "Landau Levels",
@@ -38,7 +50,7 @@
   },
   "lim2023hopf": {
     "featured": true,
-    "summary": "Establishes the real Hopf insulator in four-band PT-symmetric systems, whose delicate topology depends on both occupied and unoccupied bands.",
+    "summary": "Establishes the real Hopf insulator in four-band PT-symmetric systems.",
     "tags": [
       "Topology",
       "Hopf Insulator",
