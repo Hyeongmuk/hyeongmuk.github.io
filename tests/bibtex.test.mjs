@@ -6,7 +6,7 @@ import { parseBibtex, publicationFromBib } from '../src/lib/bibtex.mjs';
 test('parses verified paper records', () => {
   const bib = readFileSync(new URL('../src/data/publications.bib', import.meta.url), 'utf8');
   const records = parseBibtex(bib);
-  assert.equal(records.length, 5);
+  assert.equal(records.length, 6);
   assert.equal(records.find(r => r.id === 'lim2026quaternion').title,
     'Quaternion-Kähler geometry of time reversal symmetric crystals');
   const qk = publicationFromBib(records.find(r => r.id === 'lim2026quaternion'));

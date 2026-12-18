@@ -31,6 +31,6 @@ To deploy to GitHub Pages, merge tested changes into `main`. GitHub Actions buil
 
 ## Verification
 
-Use `npm test`, `npm run build`, and `node scripts/verify-visitor-site.mjs` for every pull request. CI runs these automatically. `.gitignore` excludes dependencies and generated files from future commits, but already-tracked copies require a **separate explicit** `git rm --cached` cleanup. Confirm in a browser: left navigation, 2 featured publications, all published notes, PDF download, photo mobile/desktop layout, About CV links, search and keyword filtering, and sitemap.
+Use `npm test`, `npm run build`, and `node scripts/verify-visitor-site.mjs` for every pull request. CI runs these automatically. `.gitignore` excludes dependencies and generated files from future commits, but already-tracked copies require a **separate explicit** `git rm --cached` cleanup. Confirm in a browser: left navigation, 3 featured publications, all published notes, PDF download, photo mobile/desktop layout, About CV links, search and keyword filtering, and sitemap.
 
 See `RELEASE_NOTES_2026-10-26_ko.md` and `CONTENT_REVIEW_EN.md` for current revision details and editorial wording.
