@@ -9,7 +9,7 @@ const papers=parseBibtex(read('src/data/publications.bib')).map(x=>publicationFr
 test('publications support multiple research areas and retain selected highlights',()=>{
   const qk=papers.find(x=>x.id==='lim2026quaternion');
   assert.deepEqual(qk.areas,['Quantum Geometry','Band Topology']);
-  assert.deepEqual(papers.filter(x=>x.featured).map(x=>x.id).sort(),['lim2023hopf','lim2026quaternion']);
+  assert.deepEqual(papers.filter(x=>x.featured).map(x=>x.id).sort(),['lim2023hopf','lim2026delicate','lim2026quaternion']);
   for(const p of papers)assert.ok(p.areas.length>=1);
 });
 test('archive filter matches items listed under several areas',()=>{
