@@ -5,7 +5,7 @@ const notes = defineCollection({
   schema: z.object({
     title: z.string(), description: z.string(), date: z.coerce.date(),
     topic: z.string().default('Study notes'),
-    category: z.enum(['qft','mathematics','condensed']),
+    category: z.enum(['qft','mathematics','condensed','quantum-information']),
     tags: z.array(z.string()).default([]),
     relations: z.array(z.object({
       note: z.string(),
