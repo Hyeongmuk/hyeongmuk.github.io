@@ -5,10 +5,13 @@ date: 2026-12-17
 topic: 'Quantum Error Correction'
 category: 'quantum-information'
 tags: ["CSS Codes", "Toric Code", "Chain Complexes", "Cup Product"]
-complete: false
+complete: true
 pages: 15
 status: published
 pdf: '/downloads/why-the-toric-code-is-a-code.pdf'
+relations:
+  - note: toric-code-demystified
+    type: related
 ---
 
 This note reads a CSS code as a chain complex over $\mathbb{F}_2$: qubits sit on edges, $Z$-type operators are 1-chains and $X$-type operators are 1-cochains. In this language the codewords are labelled by cohomology classes, the distance is set by cycles that are not boundaries, and the toric code is the case of the torus. The last section builds controlled-$Z$ logical gates from the cup product.
@@ -20,4 +23,4 @@ This note reads a CSS code as a chain complex over $\mathbb{F}_2$: qubits sit on
 3. Toric code and other examples: the [[4,2,2]] code, the toric code, and a square with boundary.
 4. Cup product and controlled Z: definition and properties; the cup product in the circuit.
 
-Read the full **15-page PDF** in a new tab or download it. This is a working draft and has not been labelled complete by the author.
+Read the full **15-page PDF** in a new tab or download it. This is a personal study note and is not a peer-reviewed publication.
