@@ -27,7 +27,7 @@
       "label": "02 / ESTABLISHED RESEARCH",
       "title": "Band Topology",
       "question": "What topological information is lost when we look only at the occupied bands?",
-      "text": "Some band-topological structures depend on the wave functions of both occupied and unoccupied states. In the real Hopf insulator, we characterized delicate three-dimensional topology in four-band systems with spinless PT symmetry, including independent Hopf invariants and associated boundary phenomena. I am also interested in the structure of unconventional topological phase transitions.",
+      "text": "Some band-topological structures depend on the wave functions of both occupied and unoccupied states. In the real Hopf insulator, we characterized delicate three-dimensional topology in four-band systems with spinless PT symmetry, including independent Hopf invariants and associated boundary phenomena. More generally, we classified delicate and multigap band structures with a fixed number of bands in zero to four dimensions, for symmetries that act locally in momentum space. I am also interested in the structure of unconventional topological phase transitions.",
       "note": "These results highlight why the full multiband wave-function structure matters for topological classification.",
       "area": "Band Topology",
       "figure": {
