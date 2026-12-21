@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 const read = p => readFileSync(new URL(`../${p}`,import.meta.url),'utf8');
 
-test('homepage uses the two user-selected featured papers',()=>{
+test('homepage uses the three user-selected featured papers',()=>{
   const meta=JSON.parse(read('src/data/publication-meta.json'));
   assert.deepEqual(Object.keys(meta).filter(k=>meta[k].featured).sort(),[
-    'lim2023hopf','lim2026quaternion']);
+    'lim2023hopf','lim2026delicate','lim2026quaternion']);
 });
 test('research distinguishes demonstrated results from future interests',()=>{
   const s=read('src/data/research.json');

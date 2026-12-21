@@ -95,7 +95,7 @@ Error: Public-site verification found 1 problem(s).
 
 | URL | 파일 | 유지할 내용 |
 |---|---|---|
-| `/` | `src/pages/index.astro` | 연구 질문, 프로필 사진, 소속/학위 예정, 첫 화면 버튼 줄은 `Explore research →`와 `Academic CV ↗` 두 개만, 연구 분야 3개, 대표 논문 2편, 대표 Study Notes 3개(노트 frontmatter의 `featured: 1|2|3`이 Home 위치: Toric Code → Haldane–LSM → Källén–Lehmann) |
+| `/` | `src/pages/index.astro` | 연구 질문, 프로필 사진, 소속/학위 예정, 첫 화면 버튼 줄은 `Explore research →`와 `Academic CV ↗` 두 개만, 연구 분야 3개, 대표 논문 3편(Selected publications), 대표 Study Notes 3개(노트 frontmatter의 `featured: 1|2|3`이 Home 위치: Toric Code → Haldane–LSM → Källén–Lehmann) |
 | `/research/` | `src/pages/research.astro`, `src/data/research.json` | `#geometry` / `#topology` / `#manybody`. 섹션 문구·그림·관련 노트는 `research.json`. QK 원본 그림 + 원래 캡션(geometry), Hopf 상전이 그림(topology). §03에만 "Related study notes" 4개(`relatedNotes`); 01·02는 논문만 |
 | `/publications/` | `src/pages/publications.astro` | 논문 4편, 분야 탭·검색·키워드 패널, 연도별 분류. 개발자 안내 금지 |
 | `/notes/` | `src/pages/notes/index.astro` | 공개 노트 13개, 분야 탭·검색·키워드 패널, 흰 카드에 제목·정보 한 줄·PDF 링크만 (설명은 상세 페이지에만), 하단 "How these notes are written." 문단 |
@@ -135,7 +135,7 @@ Error: Public-site verification found 1 problem(s).
 - `src/lib/bibtex.mjs`: BibTeX 파서
 - `src/lib/publications.mjs`: 단일 `publications` 집합, Home의 `featuredPublications`, Research의 `researchPublications(area)`
 - `src/components/PaperCard.astro`: 공통 논문 카드. URL/출처를 중복 구현하지 않는다 (PDF 링크 중복 문제를 고친 이력 있음).
-- Featured는 정확히 2편: `lim2026quaternion`, `lim2023hopf`.
+- Featured는 정확히 3편: `lim2026delicate`, `lim2026quaternion`, `lim2023hopf`.
 - Google Scholar와 자동 동기화하지 않는다. 근거는 `PUBLICATION_SOURCES.md` (Scholar 429, 4편 수기 대조). 새 논문의 출판 상태는 임의로 확정하지 않는다.
 
 ### Notes
@@ -208,7 +208,7 @@ Error: Public-site verification found 1 problem(s).
 
 `npm run dev` 후 권장 뷰포트: 1440×900, 1280×800, 768×1024, 390×844, 320×700.
 
-- [ ] Home: 사진이 얼굴을 어색하게 자르거나 텍스트와 겹치지 않음. Featured 논문 정확히 2편, 대표 노트 3개.
+- [ ] Home: 사진이 얼굴을 어색하게 자르거나 텍스트와 겹치지 않음. Featured 논문 정확히 3편, 대표 노트 3개.
 - [ ] Research: 세 범주의 established / broader interests 구분 정확. Band Topology 그림과 캡션, §03 "Related study notes" 카드가 Study notes 카드와 같은 모양.
 - [ ] Research QK 그림: 제목과 `k_t + k_y J` 등 수식이 겹치지 않음. 내부 label이 잘리거나 덮이지 않음.
 - [ ] QK 캡션: 한 줄 비교 문장 + `View larger ↗`, 다음 행 `Associated paper`만. `figure-explainer` 없음.

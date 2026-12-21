@@ -11,6 +11,18 @@
       "Quantum Geometry"
     ]
   },
+  "lim2026delicate": {
+    "featured": true,
+    "summary": "Classifies delicate and multigap band topology under momentum-preserving symmetries in zero to four dimensions.",
+    "tags": [
+      "Band Topology",
+      "Delicate Topology",
+      "Multigap Topology"
+    ],
+    "areas": [
+      "Band Topology"
+    ]
+  },
   "lim2026quaternion": {
     "featured": true,
     "summary": "Identifies quaternion-Kähler quantum geometry for time-reversal-symmetric Kramers pairs.",
@@ -20,8 +32,7 @@
       "Quaternion-Kähler Geometry"
     ],
     "areas": [
-      "Quantum Geometry",
-      "Band Topology"
+      "Quantum Geometry"
     ]
   },
   "kim2024unconventional": {
