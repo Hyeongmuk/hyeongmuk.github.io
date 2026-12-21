@@ -1,5 +1,5 @@
 ---
-title: 'Cotangent complex'
+title: 'Cotangent Complex'
 description: 'Study notes on Kähler differentials, the cotangent complex, André–Quillen cohomology, regular embeddings, and deformation theory.'
 date: 2026-10-19
 topic: 'Derived Algebraic Geometry'
