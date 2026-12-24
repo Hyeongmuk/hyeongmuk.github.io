@@ -9,7 +9,7 @@ const allTags=notes.flatMap(note=>note.data.tags);
 const keywords=[...new Set(allTags)].sort((a,b)=>allTags.filter(x=>x===b).length-allTags.filter(x=>x===a).length || a.localeCompare(b));
 ---
 <SiteLayout active="notes" page="notes" title="Study Notes · Hyeongmuk Lim">
-  <header class="page-heading"><p class="eyebrow">PERSONAL LEARNING ARCHIVE</p><h1>Study notes<span class="title-dot">.</span></h1><p>Quantum field theory, mathematics, condensed matter physics, and quantum information. Read manuscripts in a new PDF tab or download them for later.</p></header>
+  <header class="page-heading"><p class="eyebrow">PERSONAL LEARNING ARCHIVE</p><h1>Study notes<span class="title-dot">.</span></h1><p>Condensed matter physics, quantum information, quantum field theory, string theory, and mathematics. Read manuscripts in a new PDF tab or download them for later.</p></header>
   <SearchFilter id="notes" placeholder="Search titles, subjects, or keywords…" count={notes.length} categories={noteCategories.map(c=>({...c,count:notes.filter(n=>n.data.category===c.id).length}))} keywords={keywords}/>
   <section class="notes-results" id="notes-results" data-search-root="notes">
     <div class="results-toolbar"><p role="status" aria-live="polite" data-result-count>{notes.length} notes</p></div>
