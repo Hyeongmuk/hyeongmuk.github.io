@@ -1,8 +1,9 @@
 export const noteCategories = [
- { id:'qft', title:'Quantum Field Theory', summary:'Quantization and the geometric language of fields.' },
- { id:'mathematics', title:'Mathematics', summary:'Algebra, geometry, and categorical viewpoints.' },
  { id:'condensed', title:'Condensed Matter Physics', summary:'Quantum spin chains, topology, and many-body physics.' },
  { id:'quantum-information', title:'Quantum Information', summary:'Quantum error-correcting codes and their algebraic structure.' },
+ { id:'qft', title:'Quantum Field Theory', summary:'Quantization and the geometric language of fields.' },
+ { id:'string', title:'String Theory', summary:'Worldsheet quantization of strings and dualities.' },
+ { id:'mathematics', title:'Mathematics', summary:'Algebra, geometry, and categorical viewpoints.' },
 ];
 export const publicationCategories = [
  { id:'quantum-geometry', title:'Quantum Geometry' },
