@@ -6,7 +6,7 @@ topic: 'Worldsheet String Theory'
 category: 'string'
 tags: ["String Theory", "BRST Quantization", "Virasoro Algebra", "T-duality"]
 complete: false
-pages: 22
+pages: 21
 status: published
 pdf: '/downloads/notes-on-string-theory.pdf'
 ---
@@ -16,7 +16,6 @@ These are working notes on string theory, starting from the bosonic string. They
 ## Contents
 
 1. Introduction to bosonic strings: old covariant quantization, with the Witt and Virasoro algebras; light-cone gauge quantization; BRST quantization, with Faddeev–Popov ghosts and Lie algebra cohomology; the worldsheet CFT, with vertex operators and the ghost system.
-2. Fermionic strings and supersymmetry: the GSO projection and type II strings (planned).
-3. T-duality: strings on a circle bundle and the Kaluza–Klein reduction.
+2. T-duality: strings on a circle bundle and the Kaluza–Klein reduction.
 
-Read the full **22-page PDF** in a new tab or download it. This is a working draft and has not been labelled complete by the author.
+Read the full **21-page PDF** in a new tab or download it. This is a working draft and has not been labelled complete by the author.
