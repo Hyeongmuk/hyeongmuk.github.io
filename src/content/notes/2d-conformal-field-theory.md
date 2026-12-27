@@ -6,7 +6,7 @@ topic: 'Conformal Field Theory'
 category: 'qft'
 tags: ["Conformal Field Theory", "Virasoro Algebra", "Minimal Models", "Modular Invariance"]
 complete: true
-pages: 124
+pages: 128
 status: published
 pdf: '/downloads/2d-conformal-field-theory.pdf'
 ---
@@ -22,4 +22,4 @@ These notes ask how much of a two-dimensional conformal field theory is determin
 5. Higher genus: cutting along a circle, the factorization hypothesis, and counting conformal blocks.
 6. Appendix: mathematical formulas.
 
-Read the full **124-page PDF** in a new tab or download it. This is a personal study note and is not a peer-reviewed publication.
+Read the full **128-page PDF** in a new tab or download it. This is a personal study note and is not a peer-reviewed publication.
